@@ -1,0 +1,28 @@
+# =============================================================================
+# Standalone CLO Scoped Line-Ending Policy (.gitattributes)
+# Preserves LF in Git index across platforms without forcing mass rewrites of
+# existing tracked upstream files.
+# =============================================================================
+
+* text=auto
+
+# Canonical datasets & structured configs (strict LF in index)
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+
+# Source code & documentation
+*.py text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+
+# Binary assets
+*.png binary
+*.ico binary

@@ -1,0 +1,44 @@
+# =============================================================================
+# Standalone CLO Repository .gitignore
+# =============================================================================
+
+# Environment files and credentials (preserve .env.example)
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.token
+*.cred
+
+# Python bytecode, packaging, virtual environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.coverage
+htmlcov/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sw?
+
+# Logs and runtime artifacts
+logs/
+*.log

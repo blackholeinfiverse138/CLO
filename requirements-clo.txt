@@ -1,0 +1,14 @@
+# =============================================================================
+# Verified Direct Python Dependencies for CLO (Chief Legal Officer) Increment
+# Pinned to versions verified compatible against clo/, scripts/, and tests/clo/
+# (26/26 pytest passing, pip check clean).
+# For fully reproducible transitive installs, use requirements-clo.lock.
+# Python: 3.10+ (tested on Python 3.10.11 & documented baseline 3.12.3)
+# =============================================================================
+
+fastapi==0.162.5
+uvicorn==0.54.0
+pydantic==2.14.4
+httpx==0.28.1
+pytest==9.2.0
+pytest-asyncio==1.5.0

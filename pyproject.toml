@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bhiv-clo"
+version = "1.0.0-p0"
+description = "Standalone CLO (Chief Legal Officer) Agent — Evidence-First Legal Reasoning & Governance HTTP API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi==0.162.5",
+  "uvicorn==0.54.0",
+  "pydantic==2.14.4",
+  "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "pytest-asyncio==1.5.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["clo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+addopts = ["-ra"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+include = ["clo/**/*.py", "tests/**/*.py", "scripts/**/*.py"]
+exclude = ["docs/**", ".venv/**"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501", "W291", "W293"]
+
+[tool.mypy]
+python_version = "3.10"
+files = ["clo"]
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+warn_unused_ignores = true
+check_untyped_defs = false
+no_implicit_optional = false
