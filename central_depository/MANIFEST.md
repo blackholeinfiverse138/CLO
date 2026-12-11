@@ -22,7 +22,8 @@
 | **Active Branch** | `main` | `CANONICAL` |
 | **Migration Origin** | Extracted as standalone entity from `praj33/BHIV-BIQOS` | `VERIFIED` |
 | **Execution Environment** | Python 3.12 / FastAPI / Uvicorn | `VERIFIED LOCAL` |
-| **Automated Tests** | 31 / 31 CLO Tests (+ 5 Security Scanner Tests = 36 Total Passing) | `PASSING (100%)` |
+| **Automated Tests** | 38 / 38 CLO Tests (+ 5 Security Scanner Tests = 43 Total Passing) | `PASSING (100%)` |
+| **NYAI Knowledge Convergence** | `docs/clo/05-day3-handover-and-runbook.md` & `nyai_retrieval_proof.json` | `BUILT AND VERIFIED` (local real NYAI) |
 | **Target 7-Hop Flow** | Verified via Script & REST API Suite | `100% OPERATIONAL` |
 | **SARATHI Audit Status** | `docs/clo/sarathi_independent_verification_report.json` | `VERIFIED_ACCEPTED` |
 | **Production Readiness** | Stage B Capability Increment (Deployment/Security proven locally) | `STAGE B VERIFIED` |
@@ -47,6 +48,8 @@ The canonical source code lives in the repository root under `clo/`. This deposi
 | **TANTRA Execution Adapter** | `clo/adapters/tantra_adapter.py` | Workload participant complying with EXECUTION_CONTRACT.md | ~110 |
 | **VAJRA Trust Adapter** | `clo/adapters/vajra_adapter.py` | 8-state authority lifecycle & Rule 8 Bounded Agent guard | ~165 |
 | **InsightFlow Telemetry** | `clo/adapters/insightflow_adapter.py` | Passive-only telemetry emitter (passive: true) | ~75 |
+| **Record Normalizer & Validator** | `clo/registry/normalizer.py` | Section 5 normalizer, DAG/date/SHA-256 validator & NYAI mapper | ~430 |
+| **NYAI Retrieval Adapter** | `clo/adapters/nyai_adapter.py` | HTTP bridge to existing bhiv-NYAI (`/knowledge/*`, `/graph/*`, `/nyaya/query`) | ~415 |
 
 ---
 
@@ -67,6 +70,7 @@ The canonical source code lives in the repository root under `clo/`. This deposi
 | **Local Run Guide** | `docs/clo/LOCAL_RUN_INSTRUCTIONS.md` | Reproducible local execution instructions, Swagger docs, cURL queries. |
 | **Limitations & Deployment** | `docs/clo/LIMITATIONS_AND_DEPLOYMENT.md` | Declared gaps, blockers, and next three accountable task assignments. |
 | **Sample Query Output** | `docs/clo/SAMPLE_EVIDENCE_QUERY.json` | Real live JSON payload preserving evidence, citations, and review flags. |
+| **Day 1–3 Convergence Handover** | `docs/clo/05-day3-handover-and-runbook.md` | Canonical legal knowledge foundation inventory, schema SCRs, NYAI proof & runbook. |
 
 ---
 

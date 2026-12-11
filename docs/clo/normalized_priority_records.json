@@ -1,0 +1,1107 @@
+[
+  {
+    "record_id": "BHIV-DS-LEGAL-COMPANIES-ACT-2013-001",
+    "nyai_asset_id": "b076c902-7a91-5b8f-9e5d-917b13435f63",
+    "source_id": "doc-in-companies-act-2013",
+    "title": "The Companies Act, 2013 (Act No. 18 of 2013)",
+    "short_name": "Companies Act 2013",
+    "document_type": "Primary Central Statute",
+    "authority_level": "primary_central_statute",
+    "issuing_body": "Ministry of Corporate Affairs, Government of India",
+    "subject_area": "corporate_governance",
+    "taxonomy_path": "IN/primary_central_statute/corporate_governance/companies_act_2013/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Incorporation, fiduciary director duties, financial statements, and audit committees of companies in India",
+    "relevant_entity_types": [
+      "Company",
+      "Board of Directors",
+      "Director",
+      "Audit Committee"
+    ],
+    "publication_date": "2013-08-29",
+    "effective_date": "2013-09-12",
+    "effective_period": "2013-09-12/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[REPLACES -> doc-in-companies-act-1956 @ 2013-09-12] Modernized corporate governance provisions of Companies Act, 1956.",
+      "[Section 134(5)] Enacted as Act No. 18 of 2013.",
+      "[Section 166] Codified statutory fiduciary duties under Act No. 18 of 2013.",
+      "[Section 177] Enacted as Act No. 18 of 2013."
+    ],
+    "version": "1.0.0",
+    "version_status": "current",
+    "supersedes": [
+      "doc-in-companies-act-1956"
+    ],
+    "superseded_by": [],
+    "amendment_of": [],
+    "amended_by": [],
+    "relations": [
+      {
+        "relation_type": "REPLACES",
+        "target_document_id": "doc-in-companies-act-1956",
+        "target_section": "Section 217, 291",
+        "effective_date": "2013-09-12",
+        "description": "Modernized corporate governance provisions of Companies Act, 1956.",
+        "resolved_in_corpus": false
+      }
+    ],
+    "source_url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "ab5dca2c6ec5cc05d199a4af45e0869f6f5b51fb50c934a856d0917a0a75e342",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-ca-134-5",
+        "section_number": "Section 134(5)",
+        "heading": "Directors' Responsibility Statement - Compliance Systems",
+        "text": "The Directors' Responsibility Statement referred to in clause (c) of sub-section (3) shall state that: (e) the directors, in the case of a listed company, had laid down internal financial controls to be followed by the company and that such internal financial controls are adequate and were operating effectively; and (f) the directors had devised proper systems to ensure compliance with the provisions of all applicable laws and that such systems were adequate and operating effectively.",
+        "text_sha256": "996c6554c37fb0afc86f3b1b9ac4cf6b12455c898495dc5175e883a1beb110f8",
+        "enactment_date": null,
+        "effective_date": "2013-09-12",
+        "amendment_history": "Enacted as Act No. 18 of 2013.",
+        "keywords": [
+          "directors responsibility statement",
+          "compliance systems",
+          "applicable laws",
+          "internal financial controls",
+          "adequate and effective"
+        ],
+        "source_url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf"
+      },
+      {
+        "section_id": "sec-ca-166",
+        "section_number": "Section 166",
+        "heading": "Duties of directors",
+        "text": "(1) Subject to the provisions of this Act, a director of a company shall act in accordance with the articles of the company. (2) A director of a company shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the shareholders, the community and for the protection of environment. (3) A director of a company shall exercise his duties with due and reasonable care, skill and diligence and shall exercise independent judgment.",
+        "text_sha256": "f8d71163dd902eec4d6010af263010725cbb01b31b8fd592c5227df2a9c3824a",
+        "enactment_date": null,
+        "effective_date": "2013-09-12",
+        "amendment_history": "Codified statutory fiduciary duties under Act No. 18 of 2013.",
+        "keywords": [
+          "duties of directors",
+          "good faith",
+          "reasonable care",
+          "due diligence",
+          "independent judgment",
+          "fiduciary duty"
+        ],
+        "source_url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf"
+      },
+      {
+        "section_id": "sec-ca-177",
+        "section_number": "Section 177",
+        "heading": "Audit Committee and Vigil Mechanism",
+        "text": "Every listed company and such other class or classes of companies which accept deposits or have borrowed money from banks in excess of fifty crore rupees shall establish a vigil mechanism for directors and employees to report genuine concerns in such manner as may be prescribed. The vigil mechanism shall provide for adequate safeguards against victimisation of persons who use such mechanism.",
+        "text_sha256": "965a3738af556062dc1ed6f757f37bb37f5306ae2cb4fab2f14c5c3b8da3243d",
+        "enactment_date": null,
+        "effective_date": "2013-09-12",
+        "amendment_history": "Enacted as Act No. 18 of 2013.",
+        "keywords": [
+          "audit committee",
+          "vigil mechanism",
+          "whistleblower",
+          "victimisation safeguards",
+          "genuine concerns"
+        ],
+        "source_url": "https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf"
+      }
+    ],
+    "known_gaps": [
+      "UNRESOLVED_RELATION_TARGET: REPLACES points to 'doc-in-companies-act-1956' which is absent from local canonical corpus.",
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-companies-act-2013) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-CONTRACT-ACT-1872-001",
+    "nyai_asset_id": "1adbf7dc-35cd-5f7d-9503-6bda2c3747e4",
+    "source_id": "doc-in-contract-act-1872",
+    "title": "The Indian Contract Act, 1872 (Act No. 9 of 1872)",
+    "short_name": "Indian Contract Act 1872",
+    "document_type": "Primary Central Statute",
+    "authority_level": "primary_central_statute",
+    "issuing_body": "Legislative Department, Ministry of Law and Justice, Government of India",
+    "subject_area": "commercial_contracts",
+    "taxonomy_path": "IN/primary_central_statute/commercial_contracts/contract_act_1872/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Contract formation, lawful consideration, unlawful object, and breach damages in India",
+    "relevant_entity_types": [
+      "Promisor",
+      "Promisee",
+      "Contracting Party"
+    ],
+    "publication_date": "1872-04-25",
+    "effective_date": "1872-09-01",
+    "effective_period": "1872-09-01/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[REFERENCES -> doc-in-it-act-2000 @ 2000-10-17] Governs validity of electronic proposals and acceptances recognized under Section 10A of IT Act 2000.",
+      "[Section 10] Act No. 9 of 1872.",
+      "[Section 23] Fundamental contract invalidation doctrine under Act No. 9 of 1872.",
+      "[Section 73] Act No. 9 of 1872."
+    ],
+    "version": "1.0.0",
+    "version_status": "current",
+    "supersedes": [],
+    "superseded_by": [],
+    "amendment_of": [],
+    "amended_by": [],
+    "relations": [
+      {
+        "relation_type": "REFERENCES",
+        "target_document_id": "doc-in-it-act-2000",
+        "target_section": "Section 10A",
+        "effective_date": "2000-10-17",
+        "description": "Governs validity of electronic proposals and acceptances recognized under Section 10A of IT Act 2000.",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/2187",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "c41f961840ea257b5627df2ec7df0ed2f8ccca6708e73f0ceb5be2b7d5ebca38",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-ica-10",
+        "section_number": "Section 10",
+        "heading": "What agreements are contracts",
+        "text": "All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void.",
+        "text_sha256": "8613019b17cb1390987fd6c32dc9a60281d4167c4aad5f3edb7715832308ee01",
+        "enactment_date": null,
+        "effective_date": "1872-09-01",
+        "amendment_history": "Act No. 9 of 1872.",
+        "keywords": [
+          "contract formation",
+          "agreements",
+          "free consent",
+          "competent to contract",
+          "lawful consideration",
+          "lawful object"
+        ],
+        "source_url": "https://www.indiacode.nic.in/handle/123456789/2187"
+      },
+      {
+        "section_id": "sec-ica-23",
+        "section_number": "Section 23",
+        "heading": "What considerations and objects are lawful, and what not",
+        "text": "The consideration or object of an agreement is lawful, unless—it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy. In each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.",
+        "text_sha256": "b286c2329514d7de56aba77885147c9ae2d331b438ebc01fcd4202a8b00c3901",
+        "enactment_date": null,
+        "effective_date": "1872-09-01",
+        "amendment_history": "Fundamental contract invalidation doctrine under Act No. 9 of 1872.",
+        "keywords": [
+          "lawful object",
+          "unlawful consideration",
+          "forbidden by law",
+          "fraudulent",
+          "public policy",
+          "void contract"
+        ],
+        "source_url": "https://www.indiacode.nic.in/handle/123456789/2187"
+      },
+      {
+        "section_id": "sec-ica-73",
+        "section_number": "Section 73",
+        "heading": "Compensation for loss or damage caused by breach of contract",
+        "text": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+        "text_sha256": "e94a561b4a8d24572a60adc5c28361f7a9e09c72d2bbe1c7c5eae9600b979c7d",
+        "enactment_date": null,
+        "effective_date": "1872-09-01",
+        "amendment_history": "Act No. 9 of 1872.",
+        "keywords": [
+          "breach of contract",
+          "compensation",
+          "damages",
+          "loss",
+          "direct loss",
+          "contemplation of parties"
+        ],
+        "source_url": "https://www.indiacode.nic.in/handle/123456789/2187"
+      }
+    ],
+    "known_gaps": [
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-contract-act-1872) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-DPDP-ACT-2023-001",
+    "nyai_asset_id": "01d74489-a6ab-5327-bf32-658132311f3d",
+    "source_id": "doc-in-dpdp-act-2023",
+    "title": "The Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023)",
+    "short_name": "DPDP Act 2023",
+    "document_type": "Primary Central Statute",
+    "authority_level": "primary_central_statute",
+    "issuing_body": "Ministry of Law and Justice, Legislative Department, Government of India",
+    "subject_area": "data_protection",
+    "taxonomy_path": "IN/primary_central_statute/data_protection/dpdp_act_2023/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Digital personal data processing within India and specified extraterritorial profiling/offering",
+    "relevant_entity_types": [
+      "Data Principal",
+      "Data Fiduciary",
+      "Significant Data Fiduciary",
+      "Consent Manager",
+      "Data Protection Board of India"
+    ],
+    "publication_date": "2023-08-11",
+    "effective_date": "2023-08-11",
+    "effective_period": "2023-08-11/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[AMENDS -> doc-in-it-act-2000 @ 2027-05-13] Section 44(2) of DPDP Act 2023 omits Section 43A of IT Act 2000 w.e.f. 2027-05-13 per G.S.R. 843(E).",
+      "[TRANSITIONAL_TO -> doc-in-spdi-rules-2011 @ 2027-05-13] SPDI Rules 2011 issued under Section 43A transition into DPDP Act 2023 regime w.e.f. 2027-05-13.",
+      "[Section 4] Enacted as Act No. 22 of 2023 on 11th August 2023; scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+      "[Section 6] Enacted as Act No. 22 of 2023 on 11th August 2023; scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+      "[Section 6(9)] Enacted as Act No. 22 of 2023 on 11th August 2023; commenced on 2026-11-13 (12 months from G.S.R. 843(E) dated 13-11-2025).",
+      "[Section 8] Enacted as Act No. 22 of 2023 on 11th August 2023; scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+      "[Section 27(1)(d)] Enacted as Act No. 22 of 2023 on 11th August 2023; commenced on 2026-11-13 (12 months from G.S.R. 843(E) dated 13-11-2025).",
+      "[Section 44] Enacted as Act No. 22 of 2023 on 11th August 2023; Section 44(2) scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025."
+    ],
+    "version": "1.0.0",
+    "version_status": "transitional",
+    "supersedes": [],
+    "superseded_by": [],
+    "amendment_of": [
+      "doc-in-it-act-2000"
+    ],
+    "amended_by": [],
+    "relations": [
+      {
+        "relation_type": "AMENDS",
+        "target_document_id": "doc-in-it-act-2000",
+        "target_section": "Section 43A",
+        "effective_date": "2027-05-13",
+        "description": "Section 44(2) of DPDP Act 2023 omits Section 43A of IT Act 2000 w.e.f. 2027-05-13 per G.S.R. 843(E).",
+        "resolved_in_corpus": true
+      },
+      {
+        "relation_type": "TRANSITIONAL_TO",
+        "target_document_id": "doc-in-spdi-rules-2011",
+        "target_section": "All Rules",
+        "effective_date": "2027-05-13",
+        "description": "SPDI Rules 2011 issued under Section 43A transition into DPDP Act 2023 regime w.e.f. 2027-05-13.",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "b9747f467bc04f369186bc98611e8fd3ea17c00137b9d6e9de7c108e9203dd71",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-dpdp-4",
+        "section_number": "Section 4",
+        "heading": "Grounds for processing personal data",
+        "text": "A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose—(a) for which the Data Principal has given her consent; or (b) for certain legitimate uses.",
+        "text_sha256": "fd0551871993d050a05bbcbf6e501da59edbe3f6a8b697968de4ec9c2659b7e3",
+        "enactment_date": "2023-08-11",
+        "effective_date": "2027-05-13",
+        "amendment_history": "Enacted as Act No. 22 of 2023 on 11th August 2023; scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+        "keywords": [
+          "consent",
+          "processing",
+          "lawful purpose",
+          "legitimate uses",
+          "data fiduciary",
+          "data principal"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf"
+      },
+      {
+        "section_id": "sec-dpdp-6",
+        "section_number": "Section 6",
+        "heading": "Consent requirements and withdrawal",
+        "text": "Consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action, and shall signify an agreement for processing her personal data for the specified purpose.",
+        "text_sha256": "c8b7e165dae6801c3e4958657b5f2d4d07e25cc906396584e2df9a1f597559c2",
+        "enactment_date": "2023-08-11",
+        "effective_date": "2027-05-13",
+        "amendment_history": "Enacted as Act No. 22 of 2023 on 11th August 2023; scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+        "keywords": [
+          "consent",
+          "free",
+          "specific",
+          "unambiguous",
+          "withdrawal",
+          "notice"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf"
+      },
+      {
+        "section_id": "sec-dpdp-6-9",
+        "section_number": "Section 6(9)",
+        "heading": "Registration and regulation of Consent Managers",
+        "text": "Every Consent Manager shall be registered with the Board in such manner and subject to such technical, operational, financial and other conditions as may be prescribed.",
+        "text_sha256": "3ebf6a49883f3942c5dbaeefe210c423b0627119233769718403eb490cb3b13b",
+        "enactment_date": "2023-08-11",
+        "effective_date": "2026-11-13",
+        "amendment_history": "Enacted as Act No. 22 of 2023 on 11th August 2023; commenced on 2026-11-13 (12 months from G.S.R. 843(E) dated 13-11-2025).",
+        "keywords": [
+          "consent manager",
+          "registration",
+          "data protection board",
+          "conditions",
+          "prescribed"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf"
+      },
+      {
+        "section_id": "sec-dpdp-8",
+        "section_number": "Section 8",
+        "heading": "General obligations of Data Fiduciary",
+        "text": "A Data Fiduciary shall protect personal data in its possession or under its control, including in respect of any processing undertaken by it or on its behalf by a Data Processor, by taking reasonable security safeguards to prevent personal data breach.",
+        "text_sha256": "f9b650ddf7c53d5432167cd705565bc4891be7f5dfcd6798e7e7832705858aed",
+        "enactment_date": "2023-08-11",
+        "effective_date": "2027-05-13",
+        "amendment_history": "Enacted as Act No. 22 of 2023 on 11th August 2023; scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+        "keywords": [
+          "obligations",
+          "security safeguards",
+          "data breach",
+          "data fiduciary",
+          "data processor",
+          "reasonable security"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf"
+      },
+      {
+        "section_id": "sec-dpdp-27-1-d",
+        "section_number": "Section 27(1)(d)",
+        "heading": "Powers and functions of the Board — Inquiry into Consent Manager breach",
+        "text": "The Board shall exercise and perform the following powers and functions, namely:— (d) on receipt of an intimation of breach of any condition of registration of a Consent Manager, to inquire into such breach and impose penalty as provided in this Act;",
+        "text_sha256": "ac1d16f2350825fa34de001734402cb94b7478ee64213c8ee4747b04e1e5d313",
+        "enactment_date": "2023-08-11",
+        "effective_date": "2026-11-13",
+        "amendment_history": "Enacted as Act No. 22 of 2023 on 11th August 2023; commenced on 2026-11-13 (12 months from G.S.R. 843(E) dated 13-11-2025).",
+        "keywords": [
+          "data protection board",
+          "powers",
+          "functions",
+          "consent manager",
+          "breach",
+          "inquiry",
+          "penalty"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf"
+      },
+      {
+        "section_id": "sec-dpdp-44",
+        "section_number": "Section 44",
+        "heading": "Amendments to Information Technology Act, 2000",
+        "text": "In the Information Technology Act, 2000, section 43A shall be omitted; and in section 87, in sub-section (2), clause (ob) shall be omitted.",
+        "text_sha256": "a902b1eb868f26c3191f5a83da5ea63c30ac1e057171043ca72571debe227a7e",
+        "enactment_date": "2023-08-11",
+        "effective_date": "2027-05-13",
+        "amendment_history": "Enacted as Act No. 22 of 2023 on 11th August 2023; Section 44(2) scheduled to commence on 2027-05-13 per G.S.R. 843(E) dated 13-11-2025.",
+        "keywords": [
+          "amendment",
+          "omission",
+          "section 43A",
+          "compensation",
+          "it act 2000"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf"
+      }
+    ],
+    "known_gaps": [
+      "STAGED_FUTURE_COMMENCEMENT: Section 4 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+      "STAGED_FUTURE_COMMENCEMENT: Section 6 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+      "STAGED_FUTURE_COMMENCEMENT: Section 6(9) effective_date 2026-11-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+      "STAGED_FUTURE_COMMENCEMENT: Section 8 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+      "STAGED_FUTURE_COMMENCEMENT: Section 27(1)(d) effective_date 2026-11-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+      "STAGED_FUTURE_COMMENCEMENT: Section 44 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 6 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-dpdp-act-2023) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [
+      "STATUTORY_AMENDMENT_LINK (2027-05-13): amends doc-in-it-act-2000 (Section 43A)",
+      "TRANSITIONAL_REGIME (2027-05-13): transitions with doc-in-spdi-rules-2011"
+    ],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-IT-ACT-2000-001",
+    "nyai_asset_id": "dca9ba26-42db-57e3-87cb-37c17182c5ce",
+    "source_id": "doc-in-it-act-2000",
+    "title": "The Information Technology Act, 2000 (Act No. 21 of 2000)",
+    "short_name": "IT Act 2000",
+    "document_type": "Primary Central Statute",
+    "authority_level": "primary_central_statute",
+    "issuing_body": "Parliament of India / Ministry of Electronics and Information Technology",
+    "subject_area": "cyber_and_it",
+    "taxonomy_path": "IN/primary_central_statute/cyber_and_it/it_act_2000/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Electronic governance, digital signatures, cyber contraventions, and electronic commerce across India",
+    "relevant_entity_types": [
+      "Originator",
+      "Addressee",
+      "Intermediary",
+      "Body Corporate",
+      "Certifying Authority"
+    ],
+    "publication_date": "2000-06-09",
+    "effective_date": "2000-10-17",
+    "effective_period": "2000-10-17/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[AMENDED_BY -> doc-in-it-amendment-act-2008 @ 2009-10-27] Substantially amended by Information Technology (Amendment) Act 2008.",
+      "[AMENDED_BY -> doc-in-dpdp-act-2023 @ 2027-05-13] Section 43A omitted by Section 44(2) of DPDP Act 2023 w.e.f. 2027-05-13 per G.S.R. 843(E).",
+      "[Section 10A] Inserted by Act 10 of 2009, section 6 (w.e.f. 27-10-2009).",
+      "[Section 43] Amended by Act 10 of 2009.",
+      "[Section 65] Act No. 21 of 2000."
+    ],
+    "version": "1.0.0",
+    "version_status": "amended",
+    "supersedes": [],
+    "superseded_by": [],
+    "amendment_of": [],
+    "amended_by": [
+      "doc-in-dpdp-act-2023",
+      "doc-in-it-amendment-act-2008"
+    ],
+    "relations": [
+      {
+        "relation_type": "AMENDED_BY",
+        "target_document_id": "doc-in-it-amendment-act-2008",
+        "target_section": "Section 43A, 66A-66F, 69, 72A",
+        "effective_date": "2009-10-27",
+        "description": "Substantially amended by Information Technology (Amendment) Act 2008.",
+        "resolved_in_corpus": true
+      },
+      {
+        "relation_type": "AMENDED_BY",
+        "target_document_id": "doc-in-dpdp-act-2023",
+        "target_section": "Section 43A",
+        "effective_date": "2027-05-13",
+        "description": "Section 43A omitted by Section 44(2) of DPDP Act 2023 w.e.f. 2027-05-13 per G.S.R. 843(E).",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/1999",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "e74df6016f0e5ae535277eacead1e344771d299954f06f9a652570cb4955fcb7",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-it-10a",
+        "section_number": "Section 10A",
+        "heading": "Validity of contracts formed through electronic means",
+        "text": "Where in a contract formation, the communication of proposals, the acceptance of proposals, the revocation of proposals and acceptances, as the case may be, are expressed in electronic form or by means of an electronic record, such contract shall not be deemed to be unenforceable solely on the ground that such electronic form or means was used for that purpose.",
+        "text_sha256": "01e0d334c16fe6bc33e3aec1332bb32ffd5298007c5eab3cbe51db966d395824",
+        "enactment_date": null,
+        "effective_date": "2000-10-17",
+        "amendment_history": "Inserted by Act 10 of 2009, section 6 (w.e.f. 27-10-2009).",
+        "keywords": [
+          "contract",
+          "electronic means",
+          "electronic record",
+          "validity",
+          "enforceability"
+        ],
+        "source_url": "https://www.indiacode.nic.in/handle/123456789/1999"
+      },
+      {
+        "section_id": "sec-it-43",
+        "section_number": "Section 43",
+        "heading": "Penalty and compensation for damage to computer, computer system, etc.",
+        "text": "If any person without permission of the owner or any other person who is incharge of a computer, computer system or computer network accesses or secures access, downloads, copies or extracts any data, introduces computer contaminant or virus, or damages any computer source code, he shall be liable to pay damages by way of compensation to the person so affected.",
+        "text_sha256": "d12480d611cd9b04c4bfb04e7c84e880f20bde11cd4d08ad4e07523426e7d62e",
+        "enactment_date": null,
+        "effective_date": "2000-10-17",
+        "amendment_history": "Amended by Act 10 of 2009.",
+        "keywords": [
+          "penalty",
+          "compensation",
+          "unauthorized access",
+          "computer virus",
+          "damage",
+          "data extraction"
+        ],
+        "source_url": "https://www.indiacode.nic.in/handle/123456789/1999"
+      },
+      {
+        "section_id": "sec-it-65",
+        "section_number": "Section 65",
+        "heading": "Tampering with computer source documents",
+        "text": "Whoever knowingly or intentionally conceals, destroys or alters or intentionally or knowingly causes another to conceal, destroy or alter any computer source code used for a computer, computer programme, computer system or computer network, when the computer source code is required to be kept or maintained by law, shall be punishable with imprisonment up to three years, or with fine which may extend up to two lakh rupees, or with both.",
+        "text_sha256": "94584d17ff9a75869d74dd25f0b257bada8c7e2bf39f5d5c9b366ec2156c6bf4",
+        "enactment_date": null,
+        "effective_date": "2000-10-17",
+        "amendment_history": "Act No. 21 of 2000.",
+        "keywords": [
+          "source code",
+          "tampering",
+          "destruction",
+          "alteration",
+          "imprisonment",
+          "fine"
+        ],
+        "source_url": "https://www.indiacode.nic.in/handle/123456789/1999"
+      }
+    ],
+    "known_gaps": [
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-it-act-2000) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [
+      "AMENDED_OR_OMITTED_PROVISION (2009-10-27): affected by doc-in-it-amendment-act-2008 (Section 43A, 66A-66F, 69, 72A)",
+      "AMENDED_OR_OMITTED_PROVISION (2027-05-13): affected by doc-in-dpdp-act-2023 (Section 43A)"
+    ],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-IT-AMENDMENT-ACT-2008-001",
+    "nyai_asset_id": "50d6d3fc-540d-50d9-80e9-5c51f1ead3e4",
+    "source_id": "doc-in-it-amendment-act-2008",
+    "title": "The Information Technology (Amendment) Act, 2008 (Act No. 10 of 2009)",
+    "short_name": "IT Amendment 2008",
+    "document_type": "Primary Amending Central Statute",
+    "authority_level": "primary_amending_statute",
+    "issuing_body": "Ministry of Law and Justice, Government of India",
+    "subject_area": "cyber_and_it",
+    "taxonomy_path": "IN/primary_amending_statute/cyber_and_it/it_amendment_act_2008/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Substantive amendments to Information Technology Act, 2000 including sensitive personal data compensation and intermediary liability",
+    "relevant_entity_types": [
+      "Body Corporate",
+      "Intermediary",
+      "Service Provider"
+    ],
+    "publication_date": "2009-02-05",
+    "effective_date": "2009-10-27",
+    "effective_period": "2009-10-27/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[AMENDS -> doc-in-it-act-2000 @ 2009-10-27] Substantive amendment introducing corporate data liability and cyber offenses.",
+      "[AMENDED_BY -> doc-in-dpdp-act-2023 @ 2027-05-13] Section 43A omitted by Section 44(2) of DPDP Act 2023 w.e.f. 2027-05-13 per G.S.R. 843(E).",
+      "[Section 43A] Inserted by Act 10 of 2009, section 22 (w.e.f. 27-10-2009); omission under Section 44(2) of DPDP Act 2023 scheduled for 2027-05-13 per G.S.R. 843(E). Remains active law prior to 2027-05-13.",
+      "[Section 66C] Inserted by Act 10 of 2009, section 32 (w.e.f. 27-10-2009).",
+      "[Section 72A] Inserted by Act 10 of 2009, section 39 (w.e.f. 27-10-2009)."
+    ],
+    "version": "1.0.0",
+    "version_status": "current",
+    "supersedes": [],
+    "superseded_by": [],
+    "amendment_of": [
+      "doc-in-it-act-2000"
+    ],
+    "amended_by": [
+      "doc-in-dpdp-act-2023"
+    ],
+    "relations": [
+      {
+        "relation_type": "AMENDS",
+        "target_document_id": "doc-in-it-act-2000",
+        "target_section": "Section 43A, 66, 69, 72A",
+        "effective_date": "2009-10-27",
+        "description": "Substantive amendment introducing corporate data liability and cyber offenses.",
+        "resolved_in_corpus": true
+      },
+      {
+        "relation_type": "AMENDED_BY",
+        "target_document_id": "doc-in-dpdp-act-2023",
+        "target_section": "Section 43A",
+        "effective_date": "2027-05-13",
+        "description": "Section 43A omitted by Section 44(2) of DPDP Act 2023 w.e.f. 2027-05-13 per G.S.R. 843(E).",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://egazette.gov.in/WriteReadData/2009/E_10_2009_002.pdf",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "8ba7a62770d690a3aec47a8b3a8eab21bcb0d0e02a81f66ff0ea0526024ca050",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-it-43a",
+        "section_number": "Section 43A",
+        "heading": "Compensation for failure to protect data",
+        "text": "Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected.",
+        "text_sha256": "3e4e3342040b108e36aef1fcbb1247d52e41670594fb30b728d74ba208194969",
+        "enactment_date": "2009-02-05",
+        "effective_date": "2009-10-27",
+        "amendment_history": "Inserted by Act 10 of 2009, section 22 (w.e.f. 27-10-2009); omission under Section 44(2) of DPDP Act 2023 scheduled for 2027-05-13 per G.S.R. 843(E). Remains active law prior to 2027-05-13.",
+        "keywords": [
+          "body corporate",
+          "sensitive personal data",
+          "reasonable security practices",
+          "negligence",
+          "compensation",
+          "damages"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2009/E_10_2009_002.pdf"
+      },
+      {
+        "section_id": "sec-it-66c",
+        "section_number": "Section 66C",
+        "heading": "Punishment for identity theft",
+        "text": "Whoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh.",
+        "text_sha256": "7e890cbaae11dda22c3f28050009c41ddf513a18fd0c6f0c624172d55591bd5b",
+        "enactment_date": null,
+        "effective_date": "2009-10-27",
+        "amendment_history": "Inserted by Act 10 of 2009, section 32 (w.e.f. 27-10-2009).",
+        "keywords": [
+          "identity theft",
+          "electronic signature",
+          "password",
+          "fraudulent use",
+          "imprisonment"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2009/E_10_2009_002.pdf"
+      },
+      {
+        "section_id": "sec-it-72a",
+        "section_number": "Section 72A",
+        "heading": "Punishment for disclosure of information in breach of lawful contract",
+        "text": "Save as otherwise provided in this Act or any other law for the time being in force, any person including an intermediary who, while providing services under the terms of lawful contract, has secured access to any material containing personal information about another person, with the intent to cause or knowing that he is likely to cause wrongful loss or wrongful gain discloses, without the consent of the person concerned, or in breach of a lawful contract, such material, shall be punished with imprisonment for a term which may extend to three years, or with fine which may extend to five lakh rupees, or with both.",
+        "text_sha256": "26c545180d450afda9261249688e5c6247775e9066ec8ed69b078f0574eff0cb",
+        "enactment_date": null,
+        "effective_date": "2009-10-27",
+        "amendment_history": "Inserted by Act 10 of 2009, section 39 (w.e.f. 27-10-2009).",
+        "keywords": [
+          "disclosure",
+          "breach of contract",
+          "personal information",
+          "wrongful loss",
+          "imprisonment",
+          "fine"
+        ],
+        "source_url": "https://egazette.gov.in/WriteReadData/2009/E_10_2009_002.pdf"
+      }
+    ],
+    "known_gaps": [
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-it-amendment-act-2008) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [
+      "AMENDED_OR_OMITTED_PROVISION (2027-05-13): affected by doc-in-dpdp-act-2023 (Section 43A)",
+      "STATUTORY_AMENDMENT_LINK (2009-10-27): amends doc-in-it-act-2000 (Section 43A, 66, 69, 72A)"
+    ],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-IT-INTERMEDIARY-RULES-2011-001",
+    "nyai_asset_id": "60ccd02d-c93e-5600-9d85-6ce5b0327bc3",
+    "source_id": "doc-in-it-intermediary-rules-2011",
+    "title": "The Information Technology (Intermediaries guidelines) Rules, 2011",
+    "short_name": "IT Intermediary Rules 2011",
+    "document_type": "Subordinate Delegated Legislation",
+    "authority_level": "subordinate_delegated_rules",
+    "issuing_body": "Ministry of Communications and Information Technology, Government of India",
+    "subject_area": "intermediary_liability",
+    "taxonomy_path": "IN/subordinate_delegated_rules/intermediary_liability/it_intermediary_rules_2011/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Historical intermediary due diligence rules superseded w.e.f. 2021-02-25",
+    "relevant_entity_types": [
+      "Intermediary"
+    ],
+    "publication_date": "2011-04-11",
+    "effective_date": "2011-04-11",
+    "effective_period": "2011-04-11/2021-02-25",
+    "superseded_date": "2021-02-25",
+    "amendment_history": [
+      "[SUPERSEDED_BY -> doc-in-it-rules-2021 @ 2021-02-25] Repealed and superseded in toto by IT Rules 2021 on 25th February 2021.",
+      "[Rule 3(1)] Notified vide G.S.R. 314(E) dated 11th April, 2011; superseded on 25-02-2021.",
+      "[Rule 3(4)] Interpreted by Supreme Court in Shreya Singhal (2015) to require court order or government notification; superseded in 2021.",
+      "[Rule 3(11)] Superseded on 2021-02-25 by Rule 3(2) of IT Rules 2021 (which shortened redressal to 15 days and added 24h ack)."
+    ],
+    "version": "1.0.0",
+    "version_status": "superseded",
+    "supersedes": [],
+    "superseded_by": [
+      "doc-in-it-rules-2021"
+    ],
+    "amendment_of": [],
+    "amended_by": [],
+    "relations": [
+      {
+        "relation_type": "SUPERSEDED_BY",
+        "target_document_id": "doc-in-it-rules-2021",
+        "target_section": "All Rules",
+        "effective_date": "2021-02-25",
+        "description": "Repealed and superseded in toto by IT Rules 2021 on 25th February 2021.",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://www.meity.gov.in/writereaddata/files/Information%20Technology%20%28Intermediaries%20guidelines%29%20Rules%2C%202011.pdf",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "1935da28b5c84f4f86c6f7be271498e2d2719511fd802f6b8bbdbbb12860cd95",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-itrules11-3-1",
+        "section_number": "Rule 3(1)",
+        "heading": "Due diligence to be observed by intermediary",
+        "text": "The intermediary shall observe following due diligence while discharging his duties, namely:—(1) The intermediary shall publish the rules and regulations, privacy policy and user agreement for access-or usage of the intermediary's computer resource by any person.",
+        "text_sha256": "82020fc1baf6d29db966c96a8e224f5bdeb3f85437240109b15ea0c3ab040934",
+        "enactment_date": null,
+        "effective_date": "2011-04-11",
+        "amendment_history": "Notified vide G.S.R. 314(E) dated 11th April, 2011; superseded on 25-02-2021.",
+        "keywords": [
+          "intermediary",
+          "due diligence",
+          "rules",
+          "privacy policy",
+          "user agreement"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/Information%20Technology%20%28Intermediaries%20guidelines%29%20Rules%2C%202011.pdf"
+      },
+      {
+        "section_id": "sec-itrules11-3-4",
+        "section_number": "Rule 3(4)",
+        "heading": "Intermediary action upon obtaining knowledge of unlawful content",
+        "text": "The intermediary, on obtaining knowledge by itself or been brought to actual knowledge by an affected person in writing or through email, shall act within thirty-six hours and where applicable, work with user or owner of such information to disable such information.",
+        "text_sha256": "cbd59fff99a8f02c7404aea9e49e8a37508d5f8aec571289322376506cb46ffa",
+        "enactment_date": null,
+        "effective_date": "2011-04-11",
+        "amendment_history": "Interpreted by Supreme Court in Shreya Singhal (2015) to require court order or government notification; superseded in 2021.",
+        "keywords": [
+          "takedown",
+          "actual knowledge",
+          "36 hours",
+          "disable access",
+          "affected person"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/Information%20Technology%20%28Intermediaries%20guidelines%29%20Rules%2C%202011.pdf"
+      },
+      {
+        "section_id": "sec-itrules11-3-11",
+        "section_number": "Rule 3(11)",
+        "heading": "Grievance Officer redressal timeline (1 Month)",
+        "text": "The intermediary shall publish on its website the name of the Grievance Officer and his contact details as well as mechanism by which users or any person who suffers can notify their complaints. The Grievance Officer shall redress the complaints within one month from the date of receipt of complaint.",
+        "text_sha256": "2d748969787793a51d688bcbcfc4e6cd0065e068e21050b0c305b8d84dbafd0c",
+        "enactment_date": null,
+        "effective_date": "2011-04-11",
+        "amendment_history": "Superseded on 2021-02-25 by Rule 3(2) of IT Rules 2021 (which shortened redressal to 15 days and added 24h ack).",
+        "keywords": [
+          "grievance officer",
+          "complaints",
+          "one month",
+          "redressal timeline"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/Information%20Technology%20%28Intermediaries%20guidelines%29%20Rules%2C%202011.pdf"
+      }
+    ],
+    "known_gaps": [
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-it-intermediary-rules-2011) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-IT-RULES-2021-001",
+    "nyai_asset_id": "71e61441-a498-5338-a643-fc81edfa6246",
+    "source_id": "doc-in-it-rules-2021",
+    "title": "The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+    "short_name": "IT Rules 2021",
+    "document_type": "Subordinate Delegated Legislation",
+    "authority_level": "subordinate_delegated_rules",
+    "issuing_body": "Ministry of Electronics and Information Technology, Government of India",
+    "subject_area": "intermediary_liability",
+    "taxonomy_path": "IN/subordinate_delegated_rules/intermediary_liability/it_rules_2021/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Due diligence obligations of intermediaries and Significant Social Media Intermediaries under IT Act Sec 79/87",
+    "relevant_entity_types": [
+      "Intermediary",
+      "Social Media Intermediary",
+      "Significant Social Media Intermediary",
+      "Grievance Officer"
+    ],
+    "publication_date": "2021-02-25",
+    "effective_date": "2021-02-25",
+    "effective_period": "2021-02-25/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[REPLACES -> doc-in-it-intermediary-rules-2011 @ 2021-02-25] Explicitly supersedes the Information Technology (Intermediaries guidelines) Rules, 2011.",
+      "[REFERENCES -> doc-in-it-act-2000 @ 2021-02-25] Exercised under Section 87(2)(z) and (zg) read with Section 79(2) of IT Act 2000.",
+      "[Rule 3(1)(a)] Notified vide G.S.R. 139(E) dated 25th February, 2021.",
+      "[Rule 3(2)] Replaced 30-day timeline in 2011 rules with 24-hour ack and 15-day resolution.",
+      "[Rule 3(1)(d)] Notified vide G.S.R. 139(E)."
+    ],
+    "version": "1.0.0",
+    "version_status": "current",
+    "supersedes": [
+      "doc-in-it-intermediary-rules-2011"
+    ],
+    "superseded_by": [],
+    "amendment_of": [],
+    "amended_by": [],
+    "relations": [
+      {
+        "relation_type": "REPLACES",
+        "target_document_id": "doc-in-it-intermediary-rules-2011",
+        "target_section": "All Rules",
+        "effective_date": "2021-02-25",
+        "description": "Explicitly supersedes the Information Technology (Intermediaries guidelines) Rules, 2011.",
+        "resolved_in_corpus": true
+      },
+      {
+        "relation_type": "REFERENCES",
+        "target_document_id": "doc-in-it-act-2000",
+        "target_section": "Section 79, 87",
+        "effective_date": "2021-02-25",
+        "description": "Exercised under Section 87(2)(z) and (zg) read with Section 79(2) of IT Act 2000.",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://www.meity.gov.in/writereaddata/files/Intermediary_Guidelines_and_Digital_Media_Ethics_Code_Rules-2021.pdf",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "d355b18f8a962ede8ae17734a0b683286f4d998c6bfca76a365065d52580a3ac",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-itrules21-3-1-a",
+        "section_number": "Rule 3(1)(a)",
+        "heading": "Due diligence by intermediary - Rules and Regulations",
+        "text": "The intermediary shall prominently publish on its website, mobile based application or both, as the case may be, the rules and regulations, privacy policy and user agreement for access or usage of its computer resource by any person.",
+        "text_sha256": "e7a2dbd735f84c658a219fa9ecc87fc749a6b4ec40ad216d23e6ffb1a1d84581",
+        "enactment_date": null,
+        "effective_date": "2021-02-25",
+        "amendment_history": "Notified vide G.S.R. 139(E) dated 25th February, 2021.",
+        "keywords": [
+          "intermediary",
+          "due diligence",
+          "rules",
+          "privacy policy",
+          "user agreement",
+          "publishing"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/Intermediary_Guidelines_and_Digital_Media_Ethics_Code_Rules-2021.pdf"
+      },
+      {
+        "section_id": "sec-itrules21-3-2",
+        "section_number": "Rule 3(2)",
+        "heading": "Grievance Redressal Mechanism of Intermediary",
+        "text": "The intermediary shall prominently publish on its website or mobile application the name of the Grievance Officer and his contact details as well as mechanism by which a user or a victim may make complaint against violation of the provisions of this rule. The Grievance Officer shall acknowledge the complaint within twenty-four hours and resolve it within a period of fifteen days from the date of its receipt.",
+        "text_sha256": "e007044314458c60e7b3bdce0268b585ca1d48d2a9832bec037c3c73a497bc3f",
+        "enactment_date": null,
+        "effective_date": "2021-02-25",
+        "amendment_history": "Replaced 30-day timeline in 2011 rules with 24-hour ack and 15-day resolution.",
+        "keywords": [
+          "grievance officer",
+          "complaint",
+          "acknowledgment",
+          "24 hours",
+          "15 days",
+          "redressal"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/Intermediary_Guidelines_and_Digital_Media_Ethics_Code_Rules-2021.pdf"
+      },
+      {
+        "section_id": "sec-itrules21-3-1-d",
+        "section_number": "Rule 3(1)(d)",
+        "heading": "Takedown of unlawful information upon order",
+        "text": "The intermediary, on being informed by a court order or by an appropriate government or its agency under clause (b) of sub-section (3) of section 79, shall not host, store or publish any unlawful information and shall remove or disable access to that information as early as possible, but in no case later than thirty-six hours from the receipt of the court order or on being notified by the Appropriate Government.",
+        "text_sha256": "ebaec32dd53d4d6c2b6685399e0f5df73aa233b85dcc399052aed05faafa4277",
+        "enactment_date": null,
+        "effective_date": "2021-02-25",
+        "amendment_history": "Notified vide G.S.R. 139(E).",
+        "keywords": [
+          "takedown",
+          "unlawful information",
+          "court order",
+          "appropriate government",
+          "36 hours",
+          "section 79"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/Intermediary_Guidelines_and_Digital_Media_Ethics_Code_Rules-2021.pdf"
+      }
+    ],
+    "known_gaps": [
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-it-rules-2021) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  },
+  {
+    "record_id": "BHIV-DS-LEGAL-SPDI-RULES-2011-001",
+    "nyai_asset_id": "76003ce9-cdf2-5afa-b64c-3633e704ae82",
+    "source_id": "doc-in-spdi-rules-2011",
+    "title": "The Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011",
+    "short_name": "SPDI Rules 2011",
+    "document_type": "Subordinate Delegated Legislation",
+    "authority_level": "subordinate_delegated_rules",
+    "issuing_body": "Ministry of Communications and Information Technology, Government of India",
+    "subject_area": "data_security_standards",
+    "taxonomy_path": "IN/subordinate_delegated_rules/data_security_standards/spdi_rules_2011/1.0.0",
+    "jurisdiction": "India",
+    "applicability_scope": "Sensitive personal data or information collection, privacy policy, and IS/ISO/IEC 27001 reasonable security practices",
+    "relevant_entity_types": [
+      "Body Corporate",
+      "Provider of Information"
+    ],
+    "publication_date": "2011-04-11",
+    "effective_date": "2011-04-11",
+    "effective_period": "2011-04-11/open",
+    "superseded_date": null,
+    "amendment_history": [
+      "[REFERENCES -> doc-in-it-act-2000 @ 2011-04-11] Exercised under Section 87(2)(ob) read with Section 43A of IT Act 2000.",
+      "[TRANSITIONAL_TO -> doc-in-dpdp-act-2023 @ 2027-05-13] Transitions under DPDP Act 2023 as Section 43A is omitted w.e.f. 2027-05-13 per G.S.R. 843(E).",
+      "[Rule 3] Notified vide G.S.R. 313(E) dated 11th April, 2011 under Section 43A of IT Act 2000.",
+      "[Rule 4] Notified vide G.S.R. 313(E).",
+      "[Rule 8] Standard benchmark under Section 43A; transitional in light of DPDP Act 2023."
+    ],
+    "version": "1.0.0",
+    "version_status": "transitional",
+    "supersedes": [],
+    "superseded_by": [],
+    "amendment_of": [],
+    "amended_by": [],
+    "relations": [
+      {
+        "relation_type": "REFERENCES",
+        "target_document_id": "doc-in-it-act-2000",
+        "target_section": "Section 43A",
+        "effective_date": "2011-04-11",
+        "description": "Exercised under Section 87(2)(ob) read with Section 43A of IT Act 2000.",
+        "resolved_in_corpus": true
+      },
+      {
+        "relation_type": "TRANSITIONAL_TO",
+        "target_document_id": "doc-in-dpdp-act-2023",
+        "target_section": "Section 8, Section 44",
+        "effective_date": "2027-05-13",
+        "description": "Transitions under DPDP Act 2023 as Section 43A is omitted w.e.f. 2027-05-13 per G.S.R. 843(E).",
+        "resolved_in_corpus": true
+      }
+    ],
+    "source_url": "https://www.meity.gov.in/writereaddata/files/GSR313E_10511%281%29_0.pdf",
+    "acquisition_date": "2026-11-06",
+    "ingestion_run_id": "run-clo-norm-canonical-v1",
+    "verification_status": "CLO_VERIFIED_OFFICIAL_SOURCE",
+    "document_sha256": "11a2bf0788aac4e9c106757896b9f06304b20d9568fc62084461eebad270810a",
+    "produced_by": "CLO_KNOWLEDGE_NORMALIZER_ANSH",
+    "provisions": [
+      {
+        "section_id": "sec-spdi-3",
+        "section_number": "Rule 3",
+        "heading": "Sensitive personal data or information",
+        "text": "Sensitive personal data or information of a person means such personal information which consists of information relating to:—(i) password; (ii) financial information such as Bank account or credit card or debit card or other payment instrument details; (iii) physical, physiological and mental health condition; (iv) sexual orientation; (v) medical records and history; (vi) Biometric information.",
+        "text_sha256": "1b88c4c545c70d62f085f2e227a53e86a3b018c759341360869b32694d9221ff",
+        "enactment_date": null,
+        "effective_date": "2011-04-11",
+        "amendment_history": "Notified vide G.S.R. 313(E) dated 11th April, 2011 under Section 43A of IT Act 2000.",
+        "keywords": [
+          "sensitive personal data",
+          "spdi",
+          "passwords",
+          "financial information",
+          "biometric",
+          "medical records"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/GSR313E_10511%281%29_0.pdf"
+      },
+      {
+        "section_id": "sec-spdi-4",
+        "section_number": "Rule 4",
+        "heading": "Privacy policy and disclosure of information",
+        "text": "The body corporate or any person who on behalf of body corporate collects, receives, possess, stores, deals or handle information of provider of information, shall provide a privacy policy for handling of or dealing in personal information including sensitive personal data or information and ensure that the same are available for view by such providers of information who has provided such information under lawful contract.",
+        "text_sha256": "8422da3f1e89f7f463ad29c47809544a7c8ef3a53525d6d1675e13f1426302fc",
+        "enactment_date": null,
+        "effective_date": "2011-04-11",
+        "amendment_history": "Notified vide G.S.R. 313(E).",
+        "keywords": [
+          "privacy policy",
+          "body corporate",
+          "disclosure",
+          "handling",
+          "sensitive personal data"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/GSR313E_10511%281%29_0.pdf"
+      },
+      {
+        "section_id": "sec-spdi-8",
+        "section_number": "Rule 8",
+        "heading": "Reasonable security practices and procedures (ISO 27001)",
+        "text": "A body corporate or a person on its behalf shall be considered to have complied with reasonable security practices and procedures, if they have implemented such security practices and standards and have a comprehensive documented information security programme and information security policies that contain managerial, technical, operational and physical security control measures that are commensurate with the information assets being protected with the nature of business. The international Standard IS/ISO/IEC 27001 on 'Information Technology - Security Techniques - Information Security Management System - Requirements' is one such standard.",
+        "text_sha256": "168c497243cb9b2865eaec24c865b8bc10d8cf3508d92eca2f22a763ab85825d",
+        "enactment_date": null,
+        "effective_date": "2011-04-11",
+        "amendment_history": "Standard benchmark under Section 43A; transitional in light of DPDP Act 2023.",
+        "keywords": [
+          "reasonable security practices",
+          "iso 27001",
+          "information security programme",
+          "security control measures"
+        ],
+        "source_url": "https://www.meity.gov.in/writereaddata/files/GSR313E_10511%281%29_0.pdf"
+      }
+    ],
+    "known_gaps": [
+      "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+      "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+      "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key."
+    ],
+    "verification_notes": "Normalized deterministically from CLO CanonicalLegalRegistry (doc-in-spdi-rules-2011) with SHA-256 verified over concatenated verbatim passages and distinct temporal fields.",
+    "conflict_flags": [
+      "TRANSITIONAL_REGIME (2027-05-13): transitions with doc-in-dpdp-act-2023"
+    ],
+    "schema_version": "clo-normalized-v1",
+    "nyai_target_schema": "knowledge_v1",
+    "mdu_target_schema": "mdu-legal-proposal-v1",
+    "approval_status": "CLO_NORMALIZED_PENDING_NYAI_AND_MDU_PROMOTION",
+    "write_authority_note": "Advisory knowledge record only (no binding legal determination); live MDU writes blocked pending Nupur supervisory approval."
+  }
+]

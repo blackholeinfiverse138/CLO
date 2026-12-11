@@ -1,0 +1,478 @@
+{
+  "execution_mode": "LOCAL_FASTAPI_TESTCLIENT_REAL_NYAI_RUNTIME",
+  "overall_status": "BUILT AND VERIFIED",
+  "health": {
+    "nyai_url": "http://testserver",
+    "reachable": true,
+    "health_status_code": 200,
+    "ready_status_code": 200,
+    "health": {
+      "status": "healthy",
+      "service": "nyaya-api-gateway",
+      "version": "1.0.0",
+      "timestamp": "2026-12-11T08:21:33Z"
+    },
+    "ready": {
+      "status": "degraded",
+      "timestamp": "2026-12-11T08:21:34Z",
+      "dependencies": {
+        "output_bucket": {
+          "status": "PASS",
+          "detail": "output_bucket accessible"
+        },
+        "ledger": {
+          "status": "PASS",
+          "detail": "ledger accessible"
+        },
+        "retriever": {
+          "status": "PASS",
+          "detail": "legal advisor initialized"
+        },
+        "model": {
+          "status": "DEGRADED",
+          "detail": "GROQ_API_KEY not set; LLM calls may fail"
+        },
+        "evidence_repository": {
+          "status": "PASS",
+          "detail": "Evidence repository accessible (0 packages stored)"
+        },
+        "knowledge_repository": {
+          "status": "PASS",
+          "detail": "Knowledge repository accessible (0 assets stored)"
+        },
+        "bucket_producer": {
+          "status": "DISABLED",
+          "detail": "BUCKET_PRODUCER_ENABLED=false"
+        },
+        "bhiv_core": {
+          "status": "DISABLED",
+          "detail": "BHIV_CORE_ENABLED=false"
+        },
+        "insightflow": {
+          "status": "DISABLED",
+          "detail": "INSIGHTFLOW_ENABLED=false"
+        },
+        "clo": {
+          "status": "DISABLED",
+          "detail": "CLO_ENABLED=false"
+        },
+        "samachar": {
+          "status": "DISABLED",
+          "detail": "SAMACHAR_ENABLED=false"
+        }
+      },
+      "checks_passed": 10,
+      "checks_total": 11
+    },
+    "credentials_configured": true
+  },
+  "validation_summary": {
+    "valid": true,
+    "total_records": 8,
+    "total_provisions": 27,
+    "error_count": 0,
+    "warning_count": 2
+  },
+  "sync_summary": {
+    "trace_id": "trace-clo-nyai-sync-1",
+    "assets_registered": 8,
+    "assets_already_present": 0,
+    "entities_created": 8,
+    "relationships_created": 12,
+    "registered_details": [
+      {
+        "asset_id": "b076c902-7a91-5b8f-9e5d-917b13435f63",
+        "version_id": "d41ce11a-8de0-40d2-99d7-972211be1bb0",
+        "trace_id": "b64b8b39-6182-4a02-be55-e880404889e6",
+        "version_number": 1
+      },
+      {
+        "asset_id": "1adbf7dc-35cd-5f7d-9503-6bda2c3747e4",
+        "version_id": "59f27b19-d0f7-4ddc-ac6c-744651690603",
+        "trace_id": "908ff9e6-4175-45ee-9f9e-e304ffdc2380",
+        "version_number": 1
+      },
+      {
+        "asset_id": "01d74489-a6ab-5327-bf32-658132311f3d",
+        "version_id": "ab6992eb-58a4-4267-8e23-c9813460401f",
+        "trace_id": "362659cc-31e2-4efe-92a1-c729e1f48de7",
+        "version_number": 1
+      },
+      {
+        "asset_id": "dca9ba26-42db-57e3-87cb-37c17182c5ce",
+        "version_id": "6dc1d60b-eb81-4ec9-8a22-95b266f16886",
+        "trace_id": "bf962c4d-fb52-4bdd-8f1a-fab946c0c3c8",
+        "version_number": 1
+      },
+      {
+        "asset_id": "50d6d3fc-540d-50d9-80e9-5c51f1ead3e4",
+        "version_id": "9b35e166-bac1-471e-980d-aedb9fc958f4",
+        "trace_id": "3d11ca15-a144-4473-8460-9f6f5a8171e0",
+        "version_number": 1
+      },
+      {
+        "asset_id": "60ccd02d-c93e-5600-9d85-6ce5b0327bc3",
+        "version_id": "0332534e-2889-481e-85ee-7eec62e2e976",
+        "trace_id": "8bf17da1-d726-4cd8-b3b7-743ba894e5b8",
+        "version_number": 1
+      },
+      {
+        "asset_id": "71e61441-a498-5338-a643-fc81edfa6246",
+        "version_id": "5222ed9d-15be-43ef-8172-91c6afbf81af",
+        "trace_id": "98b104e1-7f6f-4dd3-ad66-746c45bce4ef",
+        "version_number": 1
+      },
+      {
+        "asset_id": "76003ce9-cdf2-5afa-b64c-3633e704ae82",
+        "version_id": "09296803-69c2-4d9d-944f-f99eb4c84158",
+        "trace_id": "a7a7e74d-1420-4108-835f-d8a5d75d58a2",
+        "version_number": 1
+      }
+    ]
+  },
+  "idempotent_second_sync": {
+    "trace_id": "trace-clo-nyai-sync-2",
+    "assets_registered": 0,
+    "assets_already_present": 8,
+    "entities_created": 0,
+    "relationships_created": 0,
+    "registered_details": []
+  },
+  "retrieval_probes": [
+    {
+      "test_id": "NYAI-RET-01",
+      "query": "DPDP Act consent personal data commencement",
+      "passed": true,
+      "missing_expected_source_ids": [],
+      "matched_count": 5,
+      "matched_records_metadata": [
+        {
+          "source_id": "doc-in-dpdp-act-2023",
+          "record_id": "BHIV-DS-LEGAL-DPDP-ACT-2023-001",
+          "asset_id": "01d74489-a6ab-5327-bf32-658132311f3d",
+          "version": "1.0.0",
+          "publication_date": "2023-08-11",
+          "effective_date": "2023-08-11",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "transitional",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-spdi-rules-2011",
+          "record_id": "BHIV-DS-LEGAL-SPDI-RULES-2011-001",
+          "asset_id": "76003ce9-cdf2-5afa-b64c-3633e704ae82",
+          "version": "1.0.0",
+          "publication_date": "2011-04-11",
+          "effective_date": "2011-04-11",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "transitional",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-it-amendment-act-2008",
+          "record_id": "BHIV-DS-LEGAL-IT-AMENDMENT-ACT-2008-001",
+          "asset_id": "50d6d3fc-540d-50d9-80e9-5c51f1ead3e4",
+          "version": "1.0.0",
+          "publication_date": "2009-02-05",
+          "effective_date": "2009-10-27",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-contract-act-1872",
+          "record_id": "BHIV-DS-LEGAL-CONTRACT-ACT-1872-001",
+          "asset_id": "1adbf7dc-35cd-5f7d-9503-6bda2c3747e4",
+          "version": "1.0.0",
+          "publication_date": "1872-04-25",
+          "effective_date": "1872-09-01",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-it-act-2000",
+          "record_id": "BHIV-DS-LEGAL-IT-ACT-2000-001",
+          "asset_id": "dca9ba26-42db-57e3-87cb-37c17182c5ce",
+          "version": "1.0.0",
+          "publication_date": "2000-06-09",
+          "effective_date": "2000-10-17",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "amended",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        }
+      ],
+      "nyaya_query_statutes": [
+        {
+          "act": "Digital Personal Data Protection Act 2023",
+          "year": 0,
+          "section": "4",
+          "title": "Grounds for processing digital personal data & consent mandate"
+        },
+        {
+          "act": "Digital Personal Data Protection Act 2023",
+          "year": 0,
+          "section": "Section 4 / Section 8",
+          "title": "Unlawful Data Sharing & Personal Data Breach"
+        },
+        {
+          "act": "Digital Personal Data Protection Act 2023",
+          "year": 0,
+          "section": "8",
+          "title": "General obligations of data fiduciary - Protection and encryption of personal data"
+        },
+        {
+          "act": "Information Technology Act 2000",
+          "year": 0,
+          "section": "43A",
+          "title": "Compensation for failure to protect sensitive personal data"
+        }
+      ],
+      "known_gaps_surfaced": [
+        "STAGED_FUTURE_COMMENCEMENT: Section 4 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 6 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 6(9) effective_date 2026-11-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 8 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 27(1)(d) effective_date 2026-11-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 44 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+        "PARTIAL_STATUTORY_EXTRACTION: Contains 6 priority verbatim passage(s) rather than full act text.",
+        "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key.",
+        "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+        "SCR-02_NYAYA_STATUTE_SCHEMA_GAP: POST /nyaya/query StatuteSchema returned statutes without effective_date/superseded_date/source_id metadata: ['Digital Personal Data Protection Act 2023', 'Digital Personal Data Protection Act 2023', 'Digital Personal Data Protection Act 2023', 'Information Technology Act 2000']."
+      ]
+    },
+    {
+      "test_id": "NYAI-RET-02",
+      "query": "intermediary due diligence rules superseded 2021 2011",
+      "passed": true,
+      "missing_expected_source_ids": [],
+      "matched_count": 5,
+      "matched_records_metadata": [
+        {
+          "source_id": "doc-in-it-intermediary-rules-2011",
+          "record_id": "BHIV-DS-LEGAL-IT-INTERMEDIARY-RULES-2011-001",
+          "asset_id": "60ccd02d-c93e-5600-9d85-6ce5b0327bc3",
+          "version": "1.0.0",
+          "publication_date": "2011-04-11",
+          "effective_date": "2011-04-11",
+          "superseded_date": "2021-02-25",
+          "jurisdiction": "India",
+          "version_status": "superseded",
+          "supersedes": [],
+          "superseded_by": [
+            "doc-in-it-rules-2021"
+          ],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-it-rules-2021",
+          "record_id": "BHIV-DS-LEGAL-IT-RULES-2021-001",
+          "asset_id": "71e61441-a498-5338-a643-fc81edfa6246",
+          "version": "1.0.0",
+          "publication_date": "2021-02-25",
+          "effective_date": "2021-02-25",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [
+            "doc-in-it-intermediary-rules-2011"
+          ],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-spdi-rules-2011",
+          "record_id": "BHIV-DS-LEGAL-SPDI-RULES-2011-001",
+          "asset_id": "76003ce9-cdf2-5afa-b64c-3633e704ae82",
+          "version": "1.0.0",
+          "publication_date": "2011-04-11",
+          "effective_date": "2011-04-11",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "transitional",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-companies-act-2013",
+          "record_id": "BHIV-DS-LEGAL-COMPANIES-ACT-2013-001",
+          "asset_id": "b076c902-7a91-5b8f-9e5d-917b13435f63",
+          "version": "1.0.0",
+          "publication_date": "2013-08-29",
+          "effective_date": "2013-09-12",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [
+            "doc-in-companies-act-1956"
+          ],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-it-amendment-act-2008",
+          "record_id": "BHIV-DS-LEGAL-IT-AMENDMENT-ACT-2008-001",
+          "asset_id": "50d6d3fc-540d-50d9-80e9-5c51f1ead3e4",
+          "version": "1.0.0",
+          "publication_date": "2009-02-05",
+          "effective_date": "2009-10-27",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        }
+      ],
+      "nyaya_query_statutes": [],
+      "known_gaps_surfaced": [
+        "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+        "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+        "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key.",
+        "UNRESOLVED_RELATION_TARGET: REPLACES points to 'doc-in-companies-act-1956' which is absent from local canonical corpus."
+      ]
+    },
+    {
+      "test_id": "NYAI-RET-03",
+      "query": "Section 43A reasonable security practices compensation",
+      "passed": true,
+      "missing_expected_source_ids": [],
+      "matched_count": 6,
+      "matched_records_metadata": [
+        {
+          "source_id": "doc-in-spdi-rules-2011",
+          "record_id": "BHIV-DS-LEGAL-SPDI-RULES-2011-001",
+          "asset_id": "76003ce9-cdf2-5afa-b64c-3633e704ae82",
+          "version": "1.0.0",
+          "publication_date": "2011-04-11",
+          "effective_date": "2011-04-11",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "transitional",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-it-amendment-act-2008",
+          "record_id": "BHIV-DS-LEGAL-IT-AMENDMENT-ACT-2008-001",
+          "asset_id": "50d6d3fc-540d-50d9-80e9-5c51f1ead3e4",
+          "version": "1.0.0",
+          "publication_date": "2009-02-05",
+          "effective_date": "2009-10-27",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-dpdp-act-2023",
+          "record_id": "BHIV-DS-LEGAL-DPDP-ACT-2023-001",
+          "asset_id": "01d74489-a6ab-5327-bf32-658132311f3d",
+          "version": "1.0.0",
+          "publication_date": "2023-08-11",
+          "effective_date": "2023-08-11",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "transitional",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-companies-act-2013",
+          "record_id": "BHIV-DS-LEGAL-COMPANIES-ACT-2013-001",
+          "asset_id": "b076c902-7a91-5b8f-9e5d-917b13435f63",
+          "version": "1.0.0",
+          "publication_date": "2013-08-29",
+          "effective_date": "2013-09-12",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [
+            "doc-in-companies-act-1956"
+          ],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-contract-act-1872",
+          "record_id": "BHIV-DS-LEGAL-CONTRACT-ACT-1872-001",
+          "asset_id": "1adbf7dc-35cd-5f7d-9503-6bda2c3747e4",
+          "version": "1.0.0",
+          "publication_date": "1872-04-25",
+          "effective_date": "1872-09-01",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "current",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        },
+        {
+          "source_id": "doc-in-it-act-2000",
+          "record_id": "BHIV-DS-LEGAL-IT-ACT-2000-001",
+          "asset_id": "dca9ba26-42db-57e3-87cb-37c17182c5ce",
+          "version": "1.0.0",
+          "publication_date": "2000-06-09",
+          "effective_date": "2000-10-17",
+          "superseded_date": null,
+          "jurisdiction": "India",
+          "version_status": "amended",
+          "supersedes": [],
+          "superseded_by": [],
+          "integrity_verified": true,
+          "integrity_status": "VERIFIED"
+        }
+      ],
+      "nyaya_query_statutes": [],
+      "known_gaps_surfaced": [
+        "SANGYAN_MANIFEST_UNLINKED: External Sangyan source acquisition manifest not present in repository; verified against official Gazette/IndiaCode/MCA/MeitY URLs in CLO corpus.",
+        "PARTIAL_STATUTORY_EXTRACTION: Contains 3 priority verbatim passage(s) rather than full act text.",
+        "MDU_LIVE_WRITE_BLOCKED: Live Parakosha MDU registration requires Nupur supervisory session and short-lived pilot API key.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 4 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 6 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 6(9) effective_date 2026-11-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 8 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 27(1)(d) effective_date 2026-11-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "STAGED_FUTURE_COMMENCEMENT: Section 44 effective_date 2027-05-13 is post-retrieval; status stays PENDING_COMMENCEMENT until reached.",
+        "PARTIAL_STATUTORY_EXTRACTION: Contains 6 priority verbatim passage(s) rather than full act text.",
+        "UNRESOLVED_RELATION_TARGET: REPLACES points to 'doc-in-companies-act-1956' which is absent from local canonical corpus."
+      ]
+    }
+  ]
+}
