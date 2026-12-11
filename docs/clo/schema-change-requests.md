@@ -1,0 +1,16 @@
+# Schema Change Requests (Day 1 Block 4 — For MDU & NYAI Owner Approval)
+
+**Author:** Ansh (CLO Legal Knowledge Workstream)  
+**Target Authorities:** Nupur Gavane (MDU Schema Authority) & Riddhi (NYAI Runtime Owner)  
+**Status Policy:** **NONE of the schema changes below have been silently implemented.** Normalized priority records currently transport all extension fields inside approved opaque payload structures (`KnowledgeAsset.content` in NYAI `knowledge_v1` and `transformation_reference` in MDU).
+
+---
+
+| Request ID | Target System / Schema | Requested Field / Contract Extension | Rationale & Gap Exposed | Authority Required | Status |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| **SCR-01** | NYAI `knowledge_v1` (`KnowledgeMetadata`) | Optional structured temporal & authority metadata (`publication_date`, `effective_date`, `superseded_date`, `version_status`, `authority_level`, `known_gaps[]`) as queryable top-level filter fields | Currently `/knowledge/assets` filters only by `jurisdiction` and `domain`; temporal status and gap filters live inside opaque `content` JSON. | Nupur (MDU) + Riddhi (NYAI) | `PROPOSED — NOT IMPLEMENTED` |
+| **SCR-02** | NYAI `tantra_v3` (`StatuteSchema`) | Add optional `source_id`, `publication_date`, `effective_date`, `superseded_date`, `version`, `version_status`, `source_url`, `supersession_links[]` to `StatuteSchema` | Observed live in Day 1 Block 3 trace (`trace-clo-day1-probe`): `/nyaya/query` returned DPDP & IT Act 43A with `year=0` and stripped staged commencement (`2027-05-13`) and Gazette URL metadata. | Riddhi (NYAI) + MDU | `PROPOSED — NOT IMPLEMENTED` |
+| **SCR-03** | NYAI `backend/db/` Dataset Registration | Approve ingesting DPDP Act 2023, IT Amendment Act 2008, IT Rules 2021, IT Rules 2011, and SPDI Rules 2011 via governed `/knowledge/ingest` -> `promote` pipeline instead of `clean_legal_advisor.py` static overrides | Prevents returning `year=0` overrides without commencement metadata. | Riddhi (NYAI) + Sangyan | `PROPOSED — NOT IMPLEMENTED` |
+| **SCR-04** | NYAI `ecosystem/clo_consumer.py` | Align routes in `CLOConsumerClient` from `/clo/status`, `/clo/legal/{id}`, `/clo/legal/query` to CLO's implemented endpoints (`/health`, `/api/v1/clo/documents*`, `/api/v1/clo/research`) | Live `/health/ready` in NYAI (`CONVERGENCE_AUDIT.md`) reports `clo: DEGRADED (404)` due to this route mismatch. | Riddhi (NYAI) + Ansh (CLO) | `PROPOSED — NOT IMPLEMENTED` |
+| **SCR-05** | MDU Core Schema (`parakosha`) | Formal approval of `domain_primary: "LEGAL"` and relationship vocabulary (`AMENDS`, `AMENDED_BY`, `REPLACES`, `SUPERSEDED_BY`, `TRANSITIONAL_TO`, `REFERENCES`) + native `evidence_hash` | Per `MDU_REVIEW_OF_CLO_LEGAL_SCHEMA_PROPOSAL.md`, legal relations currently stay encapsulated in payload pending supervisor decision. | Nupur (MDU) / Sir | `PROPOSED — UNDER REVIEW` |
+| **SCR-06** | MDU Registry Seed (`BHIV-DS-LEGAL-*`) | Supervised test registration (`BHIV-DS-LEGAL-TEST-PILOT-001`) followed by authorization for the 8 canonical datasets (`BHIV-DS-LEGAL-DPDP-ACT-2023-001` .. `CONTRACT-ACT-1872-001`) | `BHIV-DS-LEGAL-IT-ACT-2000-001` referenced in DPDP fixture is not yet registered in MDU (`MDU_PILOT_TEST_WRITE_PLAN.md` Revision 2). | Nupur (MDU) | `PROPOSED — BLOCKED ON PILOT` |

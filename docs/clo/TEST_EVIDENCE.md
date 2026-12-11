@@ -3,10 +3,10 @@
 **Product:** CLO (Chief Legal Officer) Agent Standalone Service  
 **Build Owner:** Ansh  
 **Test Runner:** `pytest 8.3.4` (Python 3.12.3)  
-**Execution Timestamp:** 2026-12-09T07:45:00Z  
+**Execution Timestamp:** 2026-12-11T08:18:59Z  
 **Target Repository:** `blackholeinfiverse138/CLO`  
-**Branch:** `main`  
-**Status:** 36/36 PASSING (31 CLO tests + 5 security scanner tests · 100% Pass Rate · 1.54s duration)  
+**Branch:** `feat/clo-nyai-knowledge-convergence`  
+**Status:** 43/43 PASSING (38 CLO tests + 5 security scanner tests · 100% Pass Rate · 1.13s duration)  
 
 ---
 
@@ -105,3 +105,18 @@ tests/test_security_scan.py::test_scan_paths_flags_tmp_fixture_and_passes_clean_
 | **SCN-30** | `test_external_http_client_full_api_and_trace_propagation` | Validates external-client HTTP-only integration (`CLOExternalClient`) across all CLO endpoints with `trace_id` continuity. | `PASS` |
 | **SCN-31** | `test_x_trace_id_header_and_cors_support_for_external_clients` | Validates `X-Trace-ID` / `X-CLO-Version` header propagation and CORS preflight for external callers. | `PASS` |
 | **SEC-01..05** | `tests/test_security_scan.py` (5 cases) | Validates tracked-file secret and forbidden-artifact scanner (`scripts/security_scan.py`). | `PASS` |
+| **SCN-32** | `test_normalize_all_canonical_records_and_validate` | Normalizes all 8 statutes & 27 passages with explicit `India` jurisdiction, separate dates, UUIDv5 IDs, and gap disclosures. | `PASS` |
+| **SCN-33** | `test_validator_rejects_inverted_dates_duplicate_ids_and_hash_tamper` | **Negative**: Rejects inverted effective/publication dates, tampered hashes, and duplicate record IDs. | `PASS` |
+| **SCN-34** | `test_validator_detects_supersession_cycles_and_undisclosed_unspecified_jurisdiction` | **Negative**: Detects supersession graph cycles and undisclosed `UNSPECIFIED` jurisdiction. | `PASS` |
+| **SCN-35** | `test_validator_manifest_check_passes_when_matching_and_errors_on_missing` | Verifies optional Sangyan manifest cross-check passes on exact match and flags missing `source_id`. | `PASS` |
+| **SCN-36** | `test_nyai_payload_mappers_preserve_knowledge_v1_contract` | Validates mapping to NYAI `RegisterAssetRequest`, `IngestRequest`, and `/graph/*` without schema mutation. | `PASS` |
+| **SCN-37** | `test_nyai_adapter_fail_closed_when_remote_key_missing` | **Negative**: Remote `NyaiRetrievalAdapter` fails closed with `PermissionError` when `NYAI_API_KEY` is unset. | `PASS` |
+| **SCN-38** | `test_nyai_adapter_sync_and_retrieval_via_mock_transport` | Verifies idempotent registration, graph linking, integrity verification, retrieval metadata survival, and `SCR-02` gap surfacing. | `PASS` |
+
+---
+
+## 3. Additional Convergence Verification Commands (`2026-12-11`)
+
+- `python3 scripts/validate_legal_records.py` -> **PASS** (`8` records, `27` provisions hashed, `0` errors, `2` warnings: `DANGLING_RELATION_TARGET` for `doc-in-companies-act-1956`, `SANGYAN_MANIFEST_NOT_PROVIDED`).
+- `python3 scripts/verify_nyai_integration.py --nyai-backend-path ../bhiv-NYAI/backend` -> **BUILT AND VERIFIED** (`LOCAL_FASTAPI_TESTCLIENT_REAL_NYAI_RUNTIME`: `8` assets + `8` entities + `12` graph relationships synced, idempotent second pass `0` duplicates, `NYAI-RET-01..03` all `PASS`, output saved to `docs/clo/nyai_retrieval_proof.json`).
+- `python3 scripts/security_scan.py` -> **PASS** (`61` tracked files checked, `0` issues).

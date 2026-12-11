@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "checked_at": "2026-12-11T08:21:26.948713+00:00",
+  "total_records": 8,
+  "total_provisions": 27,
+  "error_count": 0,
+  "warning_count": 2,
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "DANGLING_RELATION_TARGET",
+      "record_id": "BHIV-DS-LEGAL-COMPANIES-ACT-2013-001",
+      "message": "Relation 'REPLACES' references external/unloaded target 'doc-in-companies-act-1956' (disclosed in known_gaps)."
+    },
+    {
+      "severity": "warning",
+      "code": "SANGYAN_MANIFEST_NOT_PROVIDED",
+      "record_id": "CORPUS",
+      "message": "External Sangyan source manifest not present in repository; manifest resolvability marked UNKNOWN."
+    }
+  ]
+}

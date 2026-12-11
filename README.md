@@ -41,14 +41,16 @@ CLO/
 │   ├── config.py                   # Standalone CLOConfig settings loader
 │   ├── client.py                   # HTTP-only CLOExternalClient (zero internal imports)
 │   ├── schemas/models.py           # Typed request, response, provenance & adapter schemas
-│   ├── registry/                   # Canonical registry (8 Indian public statutes)
+│   ├── registry/                   # Canonical registry, normalizer & validator (8 Indian statutes, 27 passages)
 │   ├── reasoning/engine.py         # Temporal reasoning, conflict surfacing & Rule 5 guard
-│   ├── adapters/                   # TANTRA, VAJRA, MDU, InsightFlow adapters
+│   ├── adapters/                   # TANTRA, VAJRA, MDU, InsightFlow & NYAI adapters
 │   └── runtime/api.py              # FastAPI HTTP service (:8085)
-├── docs/clo/                       # Architecture specs, MDU proposals, evidence & pilot plan
+├── docs/clo/                       # Architecture specs, Day 1-3 convergence docs, MDU proposals & proofs
 ├── scripts/
 │   ├── clo_cli.py                  # Interactive CLI
 │   ├── security_scan.py            # Tracked-file secret & forbidden artifact scanner
+│   ├── validate_legal_records.py   # Canonical record normalizer & validator CLI
+│   ├── verify_nyai_integration.py  # Existing bhiv-NYAI HTTP integration & retrieval verifier
 │   ├── verify_integration_flow.py  # 7-hop integration flow verifier
 │   └── verify_sarathi_independent.py
 └── tests/

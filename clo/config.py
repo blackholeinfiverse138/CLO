@@ -63,6 +63,7 @@ class CLOConfig(BaseModel):
     mdu_base_url: str = Field(default="https://parakosha.blackholeinfiverse.com")
     tantra_execution_url: str = Field(default="http://localhost:3003")
     vajra_url: str = Field(default="http://localhost:8080")
+    nyai_url: str = Field(default="http://127.0.0.1:8000")
     insightflow_url: str = Field(default="http://localhost:3005/api/v1/telemetry")
     insightflow_api_key: str = Field(default="DEMO_INSIGHTFLOW_KEY")
     insightflow_enabled: bool = Field(default=False)
@@ -83,6 +84,7 @@ def load_settings() -> CLOConfig:
         mdu_base_url=os.getenv("CLO_MDU_URL") or os.getenv("MDU_BASE_URL") or "https://parakosha.blackholeinfiverse.com",
         tantra_execution_url=os.getenv("CLO_TANTRA_URL") or os.getenv("TANTRA_URL") or "http://localhost:3003",
         vajra_url=os.getenv("CLO_VAJRA_URL") or os.getenv("VAJRA_URL") or "http://localhost:8080",
+        nyai_url=os.getenv("CLO_NYAI_URL") or os.getenv("NYAI_URL") or "http://127.0.0.1:8000",
         insightflow_url=os.getenv("INSIGHTFLOW_URL") or "http://localhost:3005/api/v1/telemetry",
         insightflow_api_key=os.getenv("INSIGHTFLOW_API_KEY") or "DEMO_INSIGHTFLOW_KEY",
         insightflow_enabled=_parse_bool(os.getenv("INSIGHTFLOW_ENABLED"), False),
