@@ -13,7 +13,7 @@ Implements Day 2 Block 1 of the Ansh Legal Knowledge Workstream:
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 import hashlib
 import uuid
 from typing import Any, Dict, List, Literal, Optional, Set, Tuple
@@ -123,7 +123,7 @@ def derive_nyai_asset_id(record_id: str) -> str:
     return str(uuid.uuid5(BHIV_LEGAL_ASSET_NAMESPACE, f"urn:bhiv:mdu:{record_id}"))
 
 
-def _parse_iso_date(value: Optional[str]) -> Optional[datetime.date]:
+def _parse_iso_date(value: Optional[str]) -> Optional[date]:
     if not value:
         return None
     try:
